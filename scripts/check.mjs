@@ -62,11 +62,11 @@ for (const menuCopy of ["Таны үдшийн зоог", "Жимстэй шин
   if (!menuHtml.includes(menuCopy)) failures.push(`Required menu copy is missing: ${menuCopy}`);
 }
 
-for (const lotteryCopy of ["Хусхан эх, хүүхдийн амралтад гэр бүлээрээ амрах эрх", "Saygon шар айраг 5 авдар", "Ару Дана Бээжин явах Universal Studio үзэх эрх", "2 хүн", "1 хүн"]) {
+for (const lotteryCopy of ["Хусхан эх хүүхэд гэр бүлийн амралтанд амрах 1.000.000 төгрөгний эрхийн бичиг", "2 ширхэг", "Saygon шар айраг 5 авдар", "Ару Дана Бээжин явах Universal Studio үзэх эрх", "2 хүн", "1 хүн"]) {
   if (!lotteryHtml.includes(lotteryCopy)) failures.push(`Required lottery copy is missing: ${lotteryCopy}`);
 }
 
-for (const awardsCopy of ["Танай байгууллагаас салбартаа олон жил үр бүтээлтэй ажилласан ажилчнаа шагнуулах хүсэлтэй бол зохион байгуулагчдад хандан тодорхойлолтоо ирүүлэх боломжтой.", "Leaders of Mongolia <span>нэрэмжит шагнал", "3</strong><span>хүн", "“Leaders of Mongolia” өргөмжлөл", "Цом", "Ирэх жил оролцох эрх", "Ивээн тэтгэгчдийн гарын бэлэг", "Монголын оны шилдэг “Лидер залуу”-р өргөмжлөгдөнө", "Сайт, ТВ-р алдаршуулна", "Залуу удирдагч одон", "Тэргүүний залуу бизнесмен", "Тэргүүний залуу", "Салбарын тэргүүн шагнал"]) {
+for (const awardsCopy of ["Танай байгууллагаас салбартаа олон жил үр бүтээлтэй ажилласан ажилчнаа шагнуулах хүсэлтэй бол зохион байгуулагчдад хандан тодорхойлолтоо ирүүлэх боломжтой.", "The Leaders of Mongolia", "Шагнал гардуулах ёслол", "Leaders of Mongolia <span>нэрэмжит шагнал", "3</strong><span>хүн", "“Leaders of Mongolia” өргөмжлөл", "Цом", "Ирэх жил оролцох эрх", "Ивээн тэтгэгчдийн гарын бэлэг", "Монголын оны шилдэг “Лидер залуу”-р өргөмжлөгдөнө", "Сайт, ТВ-р алдаршуулна", "Оны шилдэг лидер залуу", "Young Leader of the Year 2026", "Оны шилдэг нийгмийн манлайлагч", "Social Leader of the Year 2026", "Оны шилдэг байгууллага", "Organization of the Year 2026", "Залуу удирдагч одон", "Тэргүүний залуу бизнесмен", "Тэргүүний залуу", "Салбарын тэргүүн шагнал"]) {
   if (!awardsHtml.includes(awardsCopy)) failures.push(`Required awards copy is missing: ${awardsCopy}`);
 }
 
