@@ -874,6 +874,7 @@ body:has(.thanks-bar) .music-btn{bottom:92px}
 .menu-route h1{width:100%;max-width:780px;font-family:var(--f-display);font-size:clamp(3rem,10vw,6rem);font-weight:400;line-height:.95;color:var(--ink)}
 .menu-route h1 span{display:block}
 .menu-route-lead{width:100%;max-width:560px;margin:22px auto 0;color:var(--muted);font-family:var(--f-display);font-size:clamp(1.05rem,3vw,1.35rem);line-height:1.6;overflow-wrap:anywhere}
+.menu-route-lead strong{color:var(--ink);font-weight:600;white-space:nowrap}
 .menu-route-date{display:flex;align-items:center;gap:12px;margin-top:26px;color:var(--accent);font-size:.68rem;letter-spacing:.25em}
 .menu-route-date span,.menu-route-date strong{font-weight:600}
 .menu-route-date i{width:32px;height:1px;background:color-mix(in srgb,var(--accent) 52%,transparent)}
@@ -893,8 +894,8 @@ body:has(.thanks-bar) .music-btn{bottom:92px}
 .menu-ingredients{margin:22px 0 0;padding-top:18px;border-top:1px solid color-mix(in srgb,var(--accent) 18%,transparent);color:var(--muted);font-size:.88rem;line-height:1.7}
 .menu-ingredients span{display:block;margin-bottom:6px;color:var(--accent);font-size:.58rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
 .menu-course-featured{display:grid;grid-template-columns:100px minmax(0,.55fr) minmax(0,1.5fr);align-items:center;gap:28px;padding:48px 48px}
-.menu-course-featured .menu-course-media{grid-column:1/-1;width:auto;aspect-ratio:21/8;margin:-48px -48px 12px}
-.menu-course-media-salad img{left:0;top:0;transform:translateY(-20%)}
+.menu-course-featured+.menu-course-featured{margin-top:18px}
+.menu-course-featured .menu-course-media{grid-column:1/-1;width:auto;aspect-ratio:16/9;margin:-48px -48px 12px}
 .menu-course-featured .menu-course-number{position:static;display:grid;width:74px;height:74px;place-items:center;border:1px solid color-mix(in srgb,var(--accent) 38%,transparent);border-radius:50%;font-family:var(--f-display);font-size:1.35rem;letter-spacing:.06em}
 .menu-course-featured .menu-course-label{display:block;margin:0}
 .menu-course-featured .menu-course-label span,.menu-course-featured .menu-course-label strong{display:block}
@@ -909,13 +910,9 @@ body:has(.thanks-bar) .music-btn{bottom:92px}
 .menu-main-grid .menu-course-number{z-index:2;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.9)}
 .menu-course-media{position:relative;aspect-ratio:16/10;flex:none;overflow:hidden;margin:-34px -32px 28px;border-bottom:1px solid color-mix(in srgb,var(--accent) 30%,transparent);background:var(--paper)}
 .menu-course-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 58%,rgba(5,10,22,.5));pointer-events:none}
-.menu-course-media img{position:absolute;width:200%;max-width:none;height:auto}
-.menu-course-media-chicken img{left:0;bottom:0}
-.menu-course-media-beef img{right:0;top:0}
-.menu-course-media-dessert img{right:0;bottom:0}
-@media (min-width:721px){.menu-course-media-dessert img{width:135%}}
+.menu-course-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .menu-course-dessert{margin-top:18px;background:radial-gradient(42% 130% at 100% 50%,rgba(184,50,77,.18),transparent 78%),linear-gradient(145deg,color-mix(in srgb,var(--paper) 96%,#fff),color-mix(in srgb,var(--bg) 92%,#000))}
-.menu-course-dessert .menu-course-media{aspect-ratio:21/8}
+.menu-course-dessert .menu-course-media{aspect-ratio:16/9}
 .menu-course-dessert .menu-course-number{z-index:2;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.9)}
 .menu-vvip{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(180px,.75fr) minmax(0,1.25fr);align-items:center;gap:48px;margin-top:54px;padding:44px 48px;border:1px solid color-mix(in srgb,var(--accent) 52%,transparent);border-radius:28px;background:radial-gradient(80% 180% at 0% 50%,color-mix(in srgb,var(--accent) 12%,transparent),transparent 70%),linear-gradient(145deg,color-mix(in srgb,var(--paper) 97%,#fff),color-mix(in srgb,var(--bg) 92%,#000));box-shadow:inset 0 0 0 7px color-mix(in srgb,var(--accent) 4%,transparent),0 28px 70px -52px rgba(0,0,0,.95)}
 .menu-vvip::before{content:"VVIP";position:absolute;right:-10px;bottom:-38px;color:color-mix(in srgb,var(--accent) 5%,transparent);font-family:var(--f-display);font-size:clamp(6rem,16vw,10rem);line-height:1;pointer-events:none}
@@ -949,7 +946,6 @@ body:has(.thanks-bar) .music-btn{bottom:92px}
   .dinner-menu{padding:58px 16px 30px}
   .menu-course-featured{display:block;padding:34px 26px 36px}
   .menu-course-featured .menu-course-media,.menu-course-dessert .menu-course-media{aspect-ratio:16/10;margin:-34px -26px 28px}
-  .menu-course-media-salad img{transform:translateY(-8%)}
   .menu-course-featured .menu-course-number{position:absolute;top:24px;right:28px;width:auto;height:auto;border:0;border-radius:0;font:600 .6rem/1 var(--f-body);letter-spacing:.18em}
   .menu-course-featured .menu-course-label{display:flex;margin-bottom:28px}
   .menu-course-featured .menu-course-label span,.menu-course-featured .menu-course-label strong{display:inline}
