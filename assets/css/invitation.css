@@ -891,6 +891,8 @@ body:has(.thanks-bar) .music-btn{bottom:92px}
 .menu-course-copy{position:relative;z-index:1;min-width:0;max-width:100%}
 .menu-course-en{margin:0 0 7px;color:var(--accent);font-family:var(--f-display);font-size:clamp(1.25rem,2.5vw,1.7rem);font-style:italic;line-height:1.2}
 .menu-course h2{max-width:100%;margin:0;color:var(--ink);font-family:var(--f-display);font-size:clamp(2rem,4.5vw,3.15rem);font-weight:400;line-height:1.04;overflow-wrap:anywhere}
+.menu-welcome-items{display:grid;gap:8px;list-style:none;margin:0;padding:0}
+.menu-welcome-items h2{font-size:clamp(1.5rem,3vw,2rem);line-height:1.2}
 .menu-ingredients{margin:22px 0 0;padding-top:18px;border-top:1px solid color-mix(in srgb,var(--accent) 18%,transparent);color:var(--muted);font-size:.88rem;line-height:1.7}
 .menu-ingredients span{display:block;margin-bottom:6px;color:var(--accent);font-size:.58rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
 .menu-course-featured{display:grid;grid-template-columns:100px minmax(0,.55fr) minmax(0,1.5fr);align-items:center;gap:28px;padding:48px 48px}
@@ -948,6 +950,7 @@ body:has(.thanks-bar) .music-btn{bottom:92px}
   .menu-course-featured .menu-course-media,.menu-course-dessert .menu-course-media{aspect-ratio:16/10;margin:-34px -26px 28px}
   .menu-course-featured .menu-course-number{position:absolute;top:24px;right:28px;width:auto;height:auto;border:0;border-radius:0;font:600 .6rem/1 var(--f-body);letter-spacing:.18em}
   .menu-course-featured .menu-course-label{display:flex;margin-bottom:28px}
+  .menu-course-welcome .menu-course-label{margin-bottom:14px}
   .menu-course-featured .menu-course-label span,.menu-course-featured .menu-course-label strong{display:inline}
   .menu-course-featured .menu-course-label strong{margin-top:0;font-size:.9rem}
   .menu-main-grid{grid-template-columns:1fr}
